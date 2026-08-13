@@ -1,6 +1,14 @@
+<<<<<<< HEAD
 numpy
 pandas
 tensorflow
 keras
 matplotlib
+=======
+numpy
+pandas
+tensorflow
+keras
+matplotlib
+>>>>>>> ccf8e820168b7201a8b96ffe2e074758a1bfc339
 jupyter
